@@ -1,0 +1,7 @@
+html 안에 
+head script 삽입
+
+git push 
+
+netlify 배포 
+
