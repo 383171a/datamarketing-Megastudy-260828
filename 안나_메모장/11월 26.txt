@@ -54,7 +54,11 @@ Git Hub : 클라우드 저장소 데이터 업로드 / 버전 관리
 > 데이터 삭제, 탈취
 > 인증 절차를 위한 중간 과정 필요
 > PAT => Personal Access Token 
+<<<<<<< HEAD
 
+=======
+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
+>>>>>>> 1f009d6 (261204)
 
 Mermaid & Excalidraw 
 
