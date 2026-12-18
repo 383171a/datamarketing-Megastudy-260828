@@ -103,3 +103,8 @@ ctrl + ,  => Cursor Settings 단축키
 
 https://grand-donut-547d86.netlify.app/
 
+
+
+2. git pull
+git clone https://github.com/grab/cursor-talk-to-figma-mcp.git (주소넣기)
+
